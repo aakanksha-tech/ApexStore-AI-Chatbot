@@ -1,0 +1,19 @@
+# .NET Build Output
+[Bb]in/
+[Oo]bj/
+
+# User-specific files and settings
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code settings
+.vscode/
+
+# Keep your private Gemini API Key secure!
+# We ignore appsettings.json so it is not committed to GitHub.
+appsettings.json
+
+# Local Log Files
+*.log
+.system_generated/

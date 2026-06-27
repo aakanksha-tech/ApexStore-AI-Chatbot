@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexStore - NextGen E-Commerce</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Custom stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Marked.js for Markdown Parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="background-decorations">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <!-- E-Commerce Storefront -->
+    <div class="storefront">
+        <!-- Navigation Bar -->
+        <header class="navbar">
+            <div class="nav-logo">
+                <i class="fa-solid fa-bolt logo-icon"></i>
+                <span>ApexStore</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="active">Home</a>
+                <a href="#">Products</a>
+                <a href="#">Deals</a>
+                <a href="#">Support</a>
+            </nav>
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search products...">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <button class="nav-btn" title="View Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge">3</span>
+                </button>
+                <button class="nav-btn-primary">Login</button>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <span class="hero-tag">Tech of Tomorrow</span>
+                <h1>Elevate Your Digital Experience</h1>
+                <p>Discover premium audio, high-performance peripherals, and cutting-edge smart devices designed to unleash your productivity and gaming potential.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">Shop Collection</button>
+                    <button class="btn-secondary">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <div class="glowing-orb"></div>
+                <i class="fa-solid fa-headphones hero-icon-large"></i>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="products-section">
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <a href="#" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fa-solid fa-headphones"></i>
+                        <span class="tag-hot">HOT</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Audio</span>
+                        <h3>Apex Pro Headphones</h3>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(124)</span>
+                        </div>
+                        <div class="price-row">
+                            <span class="price">$299.99</span>
+                            <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image-alt">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Wearables</span>
+                        <h3>Apex Smartwatch S5</h3>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(89)</span>
+                        </div>
+                        <div class="price-row">
+                            <span class="price">$199.99</span>
+                            <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fa-solid fa-keyboard"></i>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Peripherals</span>
+                        <h3>Apex Mechanical Keyboard</h3>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(45)</span>
+                        </div>
+                        <div class="price-row">
+                            <span class="price">$149.99</span>
+                            <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image-alt">
+                        <i class="fa-solid fa-mouse"></i>
+                        <span class="tag-sale">SALE</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="category">Peripherals</span>
+                        <h3>Apex Wireless Mouse</h3>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(67)</span>
+                        </div>
+                        <div class="price-row">
+                            <span class="price">$79.99</span>
+                            <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Floating Chat Widget Container -->
+    <div class="chat-widget-wrapper">
+        <!-- Floating Action Button (FAB) -->
+        <button class="chat-fab" id="chat-fab" title="Open Support Chat">
+            <i class="fa-solid fa-comment-dots chat-icon-open"></i>
+            <i class="fa-solid fa-xmark chat-icon-close hidden"></i>
+            <span class="notification-dot"></span>
+        </button>
+
+        <!-- Chat Container Widget -->
+        <div class="chat-container-widget" id="chat-container-widget">
+            <!-- Header -->
+            <div class="chat-header">
+                <div class="header-left">
+                    <div class="avatar-container">
+                        <div class="bot-avatar">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <span class="status-indicator online"></span>
+                    </div>
+                    <div class="header-info">
+                        <h3>ApexStore Support</h3>
+                        <span class="subtext">AI Assistant • Online</span>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <button class="header-btn" id="clear-chat" title="Clear Conversation">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Messages Area -->
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message slide-in">
+                    <div class="message-content">
+                        <p>Hello! Welcome to <strong>ApexStore</strong> support. I am your AI assistant. How can I help you today?</p>
+                    </div>
+                    <div class="message-time">Just now</div>
+                </div>
+
+                <!-- Suggestion Chips Container -->
+                <div class="chips-container" id="chips-container">
+                    <button class="chip" data-query="Track my order">
+                        <i class="fa-solid fa-truck-fast"></i> Track my order
+                    </button>
+                    <button class="chip" data-query="How do I process a refund or return?">
+                        <i class="fa-solid fa-rotate-left"></i> Return & Refunds
+                    </button>
+                    <button class="chip" data-query="What shipping options do you offer?">
+                        <i class="fa-solid fa-box-open"></i> Shipping Options
+                    </button>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <form class="chat-input-area" id="chat-form">
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="Ask support a question..." autocomplete="off" required>
+                    <button type="submit" class="send-btn" id="send-button" title="Send Message">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- JS Custom file -->
+    <script src="js/app.js"></script>
+</body>
+</html>
